@@ -1,3 +1,17 @@
+# if [[ ! -d "$HOME/efs/andpotap" ]]; then
+#     echo "Mounting EFS"
+#     sudo mount -t efs -o tls,iam fs-9c2846d5 $HOME/efs/
+# fi
+
+# agent_file="$HOME/.ssh/agent_env"
+# if [[ ! -S $HOME/.ssh/ssh-agent.sock ]]; then
+#     rm -f $HOME/.ssh/ssh-agent.sock
+#     eval $(ssh-agent -a $HOME/.ssh/ssh-agent.sock) > "$agent_file"
+#     ssh-add ~/.ssh/id_git_24
+# fi
+# export SSH_AUTH_SOCK="$HOME/.ssh/ssh-agent.sock"
+# ssh-add -l >/dev/null 2>&1
+
 if [ -f "$HOME/.bashrc" ]; then
 	source "$HOME/.bashrc"
 fi
